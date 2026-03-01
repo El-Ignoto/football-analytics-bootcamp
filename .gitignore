@@ -1,0 +1,32 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+env/
+
+# Large StatsBomb raw data (NO subir JSON pesados)
+data/statsbomb/open-data-master/data/events/
+data/statsbomb/open-data-master/data/three-sixty/
+data/statsbomb/open-data-master/data/matches/
+data/statsbomb/open-data-master/data/lineups/
+
+# Allow competitions file (es pequeño)
+!data/statsbomb/open-data-master/data/competitions.json
+
+# No subir documentación ni imágenes del repo original
+data/statsbomb/open-data-master/doc/
+data/statsbomb/open-data-master/img/
+data/statsbomb/open-data-master/LICENSE.pdf
+data/statsbomb/open-data-master/README.md
